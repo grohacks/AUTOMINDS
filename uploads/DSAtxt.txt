@@ -1,0 +1,313 @@
+LINKED LIST
+
+Find the starting point in LL FILTER: HIGH VALUE
+
+Length of Loop in LL FILTER: IMPORTANT
+
+Segregate odd and even nodes FILTER: DECENT
+
+Remove Nth node from back FILTER: IMPORTANT
+
+Find intersection point of Y LL FILTER: IMPORTANT
+
+Add 1 to number represented by LL FILTER: NICE TO KNOW
+
+Add 2 numbers in LL FILTER: IMPORTANT
+
+Reverse LL in group of K FILTER: HIGH VALUE - Tests multiple concepts
+
+Clone a Linked List with random pointer FILTER: IMPORTANT - HashMap mastery
+
+
+Monotonic Stack/Queue Problems [VVV. Imp]
+
+Number of NGEs to the right – FILTER: DECENT PRACTICE
+
+Sum of subarray minimum – FILTER: HIGH VALUE (TRICKY
+
+Asteroid Collision – FILTER: IMPORTANT
+
+Sum of subarray ranges – FILTER: HIGH VALUE (VARIANT)
+
+Remove k Digits – FILTER: IMPORTANT
+
+Maximal Rectangles – FILTER: HIGH VALUE (2D EXTENSION)
+
+The Celebrity Problem – FILTER: DECENT (O(N) TRICK)
+
+LRU cache – FILTER: VERY IMPORTANT (DS+DESIGN)
+​
+LFU cache – FILTER: HIGH VALUE HARD (TOP‑TIER ROUNDS)
+
+Sliding Window
+
+Longest Substring Without Repeating Characters – FILTER: MUST DO (TOP 75 LEETCODE TYPE)
+
+Max Consecutive Ones III – FILTER: IMPORTANT (WINDOW WITH AT MOST K FLIPS)
+
+Fruit Into Baskets – FILTER: IMPORTANT (AT MOST 2 TYPES PATTERN)
+
+Longest Repeating Character Replacement – FILTER: HIGH VALUE (FREQUENCY + WINDOW)
+
+Binary subarray with sum – FILTER: HIGH VALUE (PREFIX/WINDOW IDEA)
+
+Count number of nice subarrays – FILTER: HIGH VALUE (VARIANT OF ABOVE)
+
+Number of substring containing all three characters – FILTER: DECENT (PATTERN PRACTICE)
+
+Maximum points you can obtain from cards – FILTER: IMPORTANT (EDGE WINDOW TRICK)
+
+Longest Substring with At Most K Distinct Characters – FILTER: VERY IMPORTANT (PATTERN ROOT)
+
+Subarray with k different integers – FILTER: VERY IMPORTANT (VARIANT OF ABOVE)
+
+Minimum Window Substring – FILTER: MUST DO (SIGNATURE HARD)
+
+Minimum Window Subsequence – FILTER: NICE‑TO‑HAVE (ADVANCED, LOWER FREQUENCY)
+
+HEAPS
+
+Kth largest element in an array (use priority queue) – MUST DO
+
+Kth smallest element in an array (use priority queue) – IMPORTANT
+
+Sort K sorted array – NICE-TO-HAVE
+
+Merge M sorted Lists – MUST DO
+
+Task Scheduler – IMPORTANT
+
+Hands of Straights – NICE-TO-HAVE
+
+Design Twitter – NICE-TO-HAVE
+
+Connect n ropes with minimal cost – IMPORTANT
+
+Kth largest element in a stream of running integers – IMPORTANT
+
+Maximum Sum Combination – NICE-TO-HAVE
+
+Find Median from Data Stream – MUST DO
+
+K most frequent elements – MUST DO
+
+GREEDY
+
+Valid Parenthesis Checker – MUST DO (core stack pattern)
+
+N meetings in one room – MUST DO (standard activity‑selection greedy)
+
+Jump Game – MUST DO (very common)
+
+Jump Game 2 – IMPORTANT (extension of Jump Game)
+
+Minimum number of platforms required for a railway – IMPORTANT (interval/greedy pattern)
+
+Job sequencing Problem – IMPORTANT (classic greedy scheduling)
+
+Candy – IMPORTANT (greedy with both directions)
+
+Program for LRU Page Replacement Algorithm (this is the cache impl) – MUST DO
+
+Insert Interval – MUST DO
+
+Non‑overlapping Intervals – IMPORTANT
+
+BINARY TREES
+
+Iterative Preorder – IMPORTANT
+
+Iterative Inorder – IMPORTANT
+
+Post-order using 1 stack – IMPORTANT
+
+Check if tree is height-balanced – IMPORTANT
+
+Diameter of Binary Tree – MUST DO
+
+Maximum path sum – MUST DO
+
+Zig Zag Traversal – IMPORTANT
+
+Boundary Traversal – IMPORTANT
+
+Vertical Order Traversal – IMPORTANT
+
+Bottom View – IMPORTANT
+
+Right/Left View – MUST DO (right view especially appears often)
+
+Symmetric Binary Tree – MUST DO
+
+Root to Node Path in Binary Tree – IMPORTANT
+
+Maximum width of a Binary Tree – IMPORTANT
+
+Burn Binary Tree from a Node – IMPORTANT
+
+Count Nodes in a COMPLETE Binary Tree – IMPORTANT
+
+Requirements needed to construct a Unique Binary Tree (theory) – SKIP
+
+Construct BT from inorder + preorder – MUST DO
+
+Construct BT from inorder + postorder – IMPORTANT
+
+Serialize and deserialize Binary Tree – MUST DO
+
+Flatten Binary Tree to LinkedList – MUST DO
+
+BINARY SEARCH TREES
+
+Ceil in a Binary Search Tree – IMPORTANT
+
+Floor in a Binary Search Tree – IMPORTANT
+
+Find K-th smallest/largest element in BST – MUST DO
+
+Construct a BST from a preorder traversal – IMPORTANT
+
+Merge 2 BST's / BST Iterator (their problem link) – IMPORTANT
+
+Two Sum in BST (pair with sum K) – IMPORTANT
+
+Recover BST | Correct BST with two nodes swapped – IMPORTANT
+
+GRAPHS
+
+Number of provinces – MUST DO
+
+Connected Components in Matrix – MUST DO
+
+Rotten Oranges – IMPORTANT
+
+Flood fill – IMPORTANT
+
+0/1 Matrix (distance of nearest 1) – IMPORTANT
+
+Surrounded Regions – IMPORTANT
+
+Number of Enclaves – IMPORTANT
+
+Word ladder I – MUST DO
+
+Word ladder II – IMPORTANT
+
+Number of Distinct Islands – IMPORTANT
+
+Course Schedule I – MUST DO
+
+Course Schedule II – MUST DO
+
+Find eventual safe states – IMPORTANT
+
+Alien dictionary – IMPORTANT
+
+Shortest Path in UG with unit weights – MUST DO
+
+Shortest Path in DAG – IMPORTANT
+
+Shortest path in a binary maze – IMPORTANT
+
+Path with minimum effort – IMPORTANT
+
+Network Delay time – IMPORTANT
+
+Number of ways to arrive at destination – IMPORTANT
+
+Minimum multiplications to reach end – IMPORTANT
+
+Floyd Warshall Algorithm – IMPORTANT
+
+City with smallest number of neighbors within threshold – IMPORTANT
+
+Number of operations to make network connected – IMPORTANT
+
+Most stones removed with same row/column – IMPORTANT
+
+Accounts merge – IMPORTANT
+
+Number of islands II – IMPORTANT
+
+Making a Large Island – IMPORTANT
+
+Swim in rising water – IMPORTANT
+
+DP
+
+Frog Jump – IMPORTANT
+
+Frog Jump with k distances – IMPORTANT
+
+Maximum sum of non-adjacent elements – MUST DO
+
+House Robber – MUST DO
+
+Ninja’s Training – IMPORTANT
+
+Grid Unique Paths – MUST DO
+
+Grid Unique Paths 2 – IMPORTANT
+
+Minimum path sum in Grid – MUST DO
+
+Min path sum in Triangular Grid – IMPORTANT
+
+Min/Max Falling Path Sum – IMPORTANT
+
+3D DP: Ninja and his friends – IMPORTANT
+
+Count Subsets with Sum K – IMPORTANT
+
+Count Partitions with Given Difference – IMPORTANT
+
+Minimum Coins (coin change) / Coin Change 2 – IMPORTANT – MUST DO
+
+Print LCS – IMPORTANT
+
+Longest Palindromic Subsequence – MUST DO
+
+Min insertions to make string palindrome – IMPORTANT
+
+Min insertions/deletions to convert string – IMPORTANT
+
+Shortest Common Supersequence – IMPORTANT
+
+Distinct Subsequences – IMPORTANT
+
+Best Time to Buy and Sell Stock (I) – MUST DO
+
+Best Time II – IMPORTANT
+
+Best Time III – IMPORTANT
+
+Stock with Cooldown – IMPORTANT
+
+Stock with Transaction Fee – IMPORTANT
+
+Printing LIS – IMPORTANT
+
+LIS with Binary Search – IMPORTANT
+
+Largest Divisible Subset – IMPORTANT
+
+Longest String Chain – IMPORTANT
+
+Longest Bitonic Subsequence – IMPORTANT
+
+Number of LIS – SKIP (good but niche; optional if time is tight)
+
+Minimum Cost to Cut the Stick – IMPORTANT
+
+Burst Balloons – IMPORTANT
+
+Evaluate Boolean Expression to True – IMPORTANT
+
+Palindrome Partitioning II – MUST DO
+
+Partition Array for Maximum Sum – IMPORTANT
+
+Maximum Rectangle Area with all 1's (DP version) – IMPORTANT
+
+Count Square Submatrices with All Ones – IMPORTANT
+
